@@ -1,0 +1,14 @@
+:root {
+  --sportsky-primary: #007aff;
+  --sportsky-background: #f5f5f7;
+  --sportsky-card: rgba(255, 255, 255, 0.86);
+  --sportsky-text: #1d1d1f;
+  --sportsky-secondary-text: #6e6e73;
+  --sportsky-separator: rgba(60, 60, 67, 0.29);
+  --safe-area-top: env(safe-area-inset-top);
+  --safe-area-right: env(safe-area-inset-right);
+  --safe-area-bottom: env(safe-area-inset-bottom);
+  --safe-area-left: env(safe-area-inset-left);
+  --f7-theme-color: var(--sportsky-primary);
+  --f7-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}

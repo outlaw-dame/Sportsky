@@ -1,0 +1,3 @@
+export type ConsentScope = 'local_personalization' | 'local_search' | 'local_embeddings' | 'encrypted_sync' | 'public_profile_interests' | 'cross_network_posting' | 'server_recommendations' | 'analytics' | 'crash_reports';
+export type ConsentState = 'enabled' | 'disabled' | 'ask';
+export const defaultConsent: Record<ConsentScope, ConsentState> = { local_personalization: 'enabled', local_search: 'enabled', local_embeddings: 'ask', encrypted_sync: 'disabled', public_profile_interests: 'disabled', cross_network_posting: 'disabled', server_recommendations: 'disabled', analytics: 'disabled', crash_reports: 'ask' };

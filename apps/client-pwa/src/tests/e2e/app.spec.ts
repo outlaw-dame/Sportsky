@@ -1,0 +1,2 @@
+import { expect, test } from '@playwright/test';
+test('loads main Sportsky tabs', async ({ page }) => { await page.goto('/'); await expect(page.getByText('Today')).toBeVisible(); await expect(page.getByLabel('Live')).toBeVisible(); await expect(page.getByLabel('Communities')).toBeVisible(); await expect(page.getByLabel('Watch')).toBeVisible(); await expect(page.getByLabel('Profile')).toBeVisible(); });

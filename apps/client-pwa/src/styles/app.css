@@ -1,0 +1,5 @@
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--sportsky-background); color: var(--sportsky-text); }
+.sportsky-tabbar svg { width: 22px; height: 22px; }
+.sportsky-panel { padding: calc(24px + var(--safe-area-top)) 20px 20px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; } }

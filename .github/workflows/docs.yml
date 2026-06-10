@@ -1,0 +1,19 @@
+name: Docs
+on:
+  pull_request:
+    paths: ["docs/**", "*.md"]
+  push:
+    branches: [main]
+    paths: ["docs/**", "*.md"]
+permissions:
+  contents: read
+jobs:
+  docs-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          test -f docs/README.md
+          test -f docs/architecture/canonical-reference.md
+          test -f docs/architecture/frontend-architecture-and-native-pwa-experience.md
+          test -f docs/adr/README.md
