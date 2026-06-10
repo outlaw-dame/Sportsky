@@ -1,3 +1,6 @@
+@import 'tailwindcss';
+@import 'konsta/react/theme.css';
+
 html, body, #root { height: 100%; }
 body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--sportsky-background); color: var(--sportsky-text); }
 .sportsky-tabbar svg { width: 22px; height: 22px; }
