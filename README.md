@@ -22,11 +22,11 @@ It does **not** implement full ActivityPub, full ATProto, or Nostr server infras
 
 ## Frontend doctrine
 
-Framework7 owns app shell, routing, page stack, tabs, navbars, sheets, dialogs, panels, native-feeling transitions, and app-level mobile/PWA behavior.
-
-Konsta UI is approved only as a companion component layer inside Framework7-owned pages for custom Sportsky modules such as GameHub cards, prediction cards, source/reputation cards, and dense sports widgets.
-
-Iconoir is the default custom icon set. Native OS emoji are used by default.
+Framework7 owns the app shell, routing, page stack, navigation, tabs, sheets, dialogs, panels, and app-level theme behavior.
+Konsta is an approved companion component layer inside Framework7-owned pages.
+Konsta must not replace Framework7 routing, app shell, page stack, navbars, tab bars, sheets, dialogs, or navigation behavior.
+Iconoir is the default custom icon set.
+Native OS emoji are used by default.
 
 ## Quick start
 
